@@ -34,7 +34,7 @@ La prima cosa che viene in mente, trattandosi a tutti gli effetti di un trasform
 <br>
 ![](https://andreoidb64.github.io/img/ABPowerMonitor001a.jpg)
 <br>
-<br>Tuttavia, l'errore introdotto dalla caduta di tensione dei diodi (circa 2 x 0,6 V) rispetto alla massima tensione erogabile dal TA (che dalle prove effettuate perde di linearità oltre i gli 8V) non ci consente, nella pratica, di utilizzare questo circuito.
+<br>Tuttavia, l'errore introdotto dalla caduta di tensione dei diodi (circa 2 x 0,6 V) rispetto alla massima tensione erogabile dal TA (che dalle prove effettuate perde di linearità oltre gli 8V) non ci consente, nella pratica, di utilizzare questo circuito.
 <br>
 <br>
 Il circuito di principio utilizzato in questo progetto è invece il seguente:
