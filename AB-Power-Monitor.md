@@ -84,7 +84,6 @@ Il software poi, in funzione dei livelli di corrente prodotta dal TA, seleziona 
 <br>
 <br>A causa infatti della dispersione delle caratteristiche elettriche dei dispositivi, non è possibile affidarsi totalmente ai calcoli teorici, ma può essere necessario fare qualche piccolo "aggiustamento" ai coefficienti moltiplicativi presenti nel software:
 <br>
-<br>
 ![](https://andreoidb64.github.io/img/ABPowerMonitor008.png)
 
 
