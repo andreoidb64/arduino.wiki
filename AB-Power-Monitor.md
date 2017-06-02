@@ -65,7 +65,7 @@ Il software poi, in funzione dei livelli di corrente prodotta dal TA, seleziona 
 <br>
 <br>La resistenza variabile R14 serve per tarare lo "0" dello strumento in assenza di corrente d'ingresso.
 <br>
-<br>Infine, il buzzer SG1 collegato all'uscita digitale D8, segnala acusticamente eventuali condizioni di superamento delle soglie di consumo con suono continuo od intermittente all'avvicinarsi della soglia di allarme impostata via software.
+<br>Infine, il buzzer SG1 collegato all'uscita digitale D8, segnala acusticamente eventuali condizioni di superamento delle soglie di consumo con suono continuo o intermittente all'avvicinarsi della soglia di allarme impostata via software.
 <br>
 <br>Nelle tre immagini che seguono, potete vedere quello che appare sul display nelle condizioni di consumo "Normale", "Attenzione" e "Allarme".
 <br>
